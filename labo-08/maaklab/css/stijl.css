@@ -1,0 +1,118 @@
+/* stijl.css - labo 8, maaklab (reset.css and fonts.css are linked before this file) */
+
+/* === tokens: colours, fonts, sizes, and one duration and one curve (8.1) === */
+:root {
+  --duur: 200ms; /* one duration for every micro-interaction */
+  --curve: ease-out; /* one easing: leave fast, land softly */
+}
+
+/* === base === */
+
+body {
+  background-color: aliceblue;
+}
+h2 {
+  margin-left: 1rem;
+  padding-bottom: 1rem;
+  margin-top: 4rem;
+  border-bottom: solid 2px blue;
+}
+.datum {
+  color: darkblue;
+}
+.kaarten {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  grid-template-rows: 3fr;
+  list-style: none;
+}
+
+.kaarten li:nth-child(1) {
+  grid-column: 1/2;
+  grid-row: 1/1;
+  border: grey solid 1px;
+  border-radius: 12px;
+  padding: 1rem;
+  background-color: white;
+}
+
+.kaarten li:nth-child(2) {
+  grid-column: 2/3;
+  grid-row: 1/1;
+  border: grey solid 1px;
+  border-radius: 12px;
+  padding: 1rem;
+  background-color: white;
+}
+.kaarten li:hover {
+  transform: translateY(-0.25rem);
+  box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 0.15);
+}
+
+.kaarten li:nth-child(3) {
+  grid-column: 3/4;
+
+  border: grey solid 1px;
+  border-radius: 12px;
+  padding: 1rem;
+  background-color: white;
+}
+
+.kaarten li:nth-child(4) {
+  grid-column: 4/5;
+  border: grey solid 1px;
+  border-radius: 12px;
+  padding: 1rem;
+  background-color: white;
+}
+.knop {
+  color: white;
+  border: blue 1px solid;
+  border-radius: 5px;
+  background-color: blue;
+  text-decoration: none;
+  padding: 0.2rem;
+  margin-top: rem;
+  display: flex;
+  text-align: center;
+}
+h3 {
+}
+/* === header: links with an underline that grows from the left (8.3, 8.6) === */
+header {
+  display: flex;
+  margin: 1rem;
+  justify-content: space-between;
+}
+.kop {
+  align-items: center;
+}
+nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+nav ul li a {
+  text-decoration: none;
+  color: black;
+}
+header {
+  border-bottom: solid 1px grey;
+}
+
+/* === cards: transition on the base state (8.2), lift on hover and focus-within === */
+
+/* === hover only where hovering exists (6.9) === */
+@media (hover: hover) {
+}
+
+/* === footer === */
+footer {
+  border-top: solid 1px grey;
+}
+contact {
+  margin-left: 2rem;
+}
+/* === reduced motion (8.5) === */
